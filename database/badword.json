@@ -1,0 +1,24 @@
+{
+  "120363319580885674@g.us": {
+    "listBadword": [
+      "kontol"
+    ],
+    "createdAt": "2025-08-16T10:47:24.050Z",
+    "updatedAt": "2025-11-01T05:47:51.625Z"
+  },
+  "global-badword": {
+    "listBadword": [],
+    "createdAt": "2025-08-16T10:47:24.051Z",
+    "updatedAt": "2025-08-16T10:47:24.051Z"
+  },
+  "120363336818625871@g.us": {
+    "listBadword": [],
+    "createdAt": "2025-09-26T00:06:25.186Z",
+    "updatedAt": "2025-09-26T00:06:25.186Z"
+  },
+  "120363418248463724@g.us": {
+    "listBadword": [],
+    "createdAt": "2025-11-17T11:18:48.466Z",
+    "updatedAt": "2025-11-17T11:18:48.466Z"
+  }
+}

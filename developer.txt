@@ -1,0 +1,16 @@
+/*
+⚠️ PERINGATAN:
+Script ini **TIDAK BOLEH DIPERJUALBELIKAN** dalam bentuk apa pun!
+
+╔══════════════════════════════════════════════╗
+║                🛠️ INFORMASI SCRIPT           ║
+╠══════════════════════════════════════════════╣
+║ 📦 Version    : 1.0.0                         ║
+║ 👨‍💻 Developer  : Ichi                         ║
+║ 🌐 Base       : Autoresbot (Open Source)     ║
+║ 💻 Bot Name   : Ichibot                      ║
+╚══════════════════════════════════════════════╝
+
+📌 Script ini menggunakan base Autoresbot yang Open Source
+Dimodifikasi oleh Ichi untuk Ichibot
+*/
