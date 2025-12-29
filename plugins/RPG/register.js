@@ -129,6 +129,7 @@ async function handle(sock, messageInfo) {
         tools: {
             pickaxe: { owned: true, tier: 1, durability: 50, maxDurability: 50 },
             fishingrod: { owned: true, tier: 1, durability: 40, maxDurability: 40 },
+            axe: { owned: true, tier: 1, durability: 50, maxDurability: 50 },
         },
         food: {
             bread: 5,

@@ -10,6 +10,7 @@
 import { rpgDB, formatNumber, checkRPGEnabled } from "../../lib/rpg/index.js";
 import { WEAPONS, ARMOR, BOOTS, HELMETS, MATERIALS, getEquipment, RARITY } from "../../lib/rpg/equipment.js";
 import { SHOP_ACTIVE_SKILLS, SHOP_PASSIVE_SKILLS } from "../../lib/rpg/skills.js";
+import { PET_EGGS, PET_FOODS, rollRandomPet, calculatePetStats, DEFAULT_PET_SCHEMA } from "../../lib/rpg/pets.js";
 import { PICKAXE_TIERS } from "../../lib/rpg/mining.js";
 import { FISHING_ROD_TIERS } from "../../lib/rpg/fishing.js";
 
@@ -88,6 +89,7 @@ Kategori:
 • *.store helmets* - Helm
 • *.store food* - Makanan & Potion
 • *.store skills* - Skill Books
+• *.store pet* - Pet Eggs & Food
 
 Untuk membeli: *.buy <item_id>*
 Untuk menjual: *.sell <item_id> <jumlah>*
@@ -124,6 +126,10 @@ Untuk menjual: *.sell <item_id> <jumlah>*
         case "skills":
         case "skill":
             await showSkillsShop(sock, remoteJid, message, user);
+            break;
+        case "pet":
+        case "pets":
+            await showPetShop(sock, remoteJid, message, user);
             break;
         default:
             await sock.sendMessage(
@@ -253,6 +259,30 @@ async function showSkillsShop(sock, remoteJid, message, user) {
     }
 
     text += `\n📝 Beli: *.buy <skill_id>*`;
+
+    await sock.sendMessage(remoteJid, { text }, { quoted: message });
+}
+
+async function showPetShop(sock, remoteJid, message, user) {
+    let text = `🐾 *PET SHOP*\n\n💰 Money: ${formatNumber(user.money)}\n\n`;
+
+    text += `*🥚 PET EGGS (Gacha):*\n`;
+    for (const [id, egg] of Object.entries(PET_EGGS)) {
+        text += `• \`${id}\` - ${egg.name}\n`;
+        text += `  💰 ${formatNumber(egg.price)} | ⏰ ${egg.hatchTime / 3600000}h\n`;
+    }
+
+    text += `\n*🍖 PET FOOD:*\n`;
+    for (const [id, food] of Object.entries(PET_FOODS)) {
+        text += `• \`${id}\` - ${food.emoji} ${food.name}\n`;
+        text += `  🍖+${food.hunger}% | 💕+${food.loyalty}% | 💰 ${formatNumber(food.price)}\n`;
+    }
+
+    text += `\n*📦 SPECIAL:*\n`;
+    text += `• \`incubator\` - Instant Hatch Incubator\n`;
+    text += `  ⏰ Tetaskan telur langsung | 💰 ${formatNumber(1000000)}\n`;
+
+    text += `\n📝 Beli: *.buy <item_id>*`;
 
     await sock.sendMessage(remoteJid, { text }, { quoted: message });
 }
@@ -401,6 +431,100 @@ async function handleBuy(sock, remoteJid, message, sender, user, args) {
         await sock.sendMessage(
             remoteJid,
             { text: `✅ Berhasil mempelajari *${skill.name}*!\n\n💰 -${formatNumber(skill.price)}\n📝 ${skill.description}` },
+            { quoted: message }
+        );
+        return;
+    }
+
+    // Check pet eggs
+    if (PET_EGGS[itemId]) {
+        const egg = PET_EGGS[itemId];
+        if (user.money < egg.price) {
+            await sock.sendMessage(
+                remoteJid,
+                { text: `❌ Money tidak cukup!\n\n💰 Kamu: ${formatNumber(user.money)}\n💸 Harga: ${formatNumber(egg.price)}` },
+                { quoted: message }
+            );
+            return;
+        }
+
+        rpgDB.decrementField(sender, "money", egg.price);
+
+        // Add egg to user's eggs
+        const eggs = user.eggs || [];
+        eggs.push({
+            type: itemId,
+            hatchTime: Date.now() + egg.hatchTime,
+            purchasedAt: new Date().toISOString(),
+        });
+        rpgDB.updateUser(sender, { eggs });
+        await rpgDB.save();
+
+        await sock.sendMessage(
+            remoteJid,
+            { text: `✅ Berhasil membeli *${egg.name}*!\n\n💰 -${formatNumber(egg.price)}\n⏰ Akan menetas dalam ${egg.hatchTime / 3600000} jam\n\n_Ketik .hatch untuk menetaskan saat siap!_` },
+            { quoted: message }
+        );
+        return;
+    }
+
+    // Check pet food
+    if (PET_FOODS[itemId]) {
+        const food = PET_FOODS[itemId];
+        const totalPrice = food.price * amount;
+        if (user.money < totalPrice) {
+            await sock.sendMessage(
+                remoteJid,
+                { text: `❌ Money tidak cukup!\n\n💰 Kamu: ${formatNumber(user.money)}\n💸 Harga: ${formatNumber(totalPrice)}` },
+                { quoted: message }
+            );
+            return;
+        }
+
+        rpgDB.decrementField(sender, "money", totalPrice);
+        rpgDB.incrementField(sender, `food.${itemId}`, amount);
+        await rpgDB.save();
+
+        await sock.sendMessage(
+            remoteJid,
+            { text: `✅ Berhasil membeli *${food.name}* x${amount}!\n\n💰 -${formatNumber(totalPrice)}` },
+            { quoted: message }
+        );
+        return;
+    }
+
+    // Check incubator
+    if (itemId === "incubator") {
+        const price = 1000000;
+        if (user.money < price) {
+            await sock.sendMessage(
+                remoteJid,
+                { text: `❌ Money tidak cukup!\n\n💰 Kamu: ${formatNumber(user.money)}\n💸 Harga: ${formatNumber(price)}` },
+                { quoted: message }
+            );
+            return;
+        }
+
+        // Instantly hatch first egg
+        const eggs = user.eggs || [];
+        if (eggs.length === 0) {
+            await sock.sendMessage(
+                remoteJid,
+                { text: `❌ Kamu tidak punya telur untuk ditetaskan!` },
+                { quoted: message }
+            );
+            return;
+        }
+
+        // Set first egg to ready
+        eggs[0].hatchTime = 0;
+        rpgDB.decrementField(sender, "money", price);
+        rpgDB.updateUser(sender, { eggs });
+        await rpgDB.save();
+
+        await sock.sendMessage(
+            remoteJid,
+            { text: `✅ Incubator digunakan!\n\n💰 -${formatNumber(price)}\n🥚 Telur pertama siap ditetaskan!\n\n_Ketik .hatch untuk menetaskan_` },
             { quoted: message }
         );
         return;

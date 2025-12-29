@@ -1,0 +1,1043 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        🎮 ICHIBOT RPG SYSTEM - COMPLETE FEATURE GUIDE                        ║
+║                                   Version 1.0.0                                              ║
+║                              Last Updated: 2025-12-29                                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+════════════════════════════════════════════════════════════════════════════════
+📋 TABLE OF CONTENTS
+════════════════════════════════════════════════════════════════════════════════
+
+1.  REGISTRATION & BASIC COMMANDS
+2.  RACE SYSTEM (20 Races)
+3.  SKILL SYSTEM (Passive & Active)
+4.  EQUIPMENT SYSTEM
+5.  GATHERING SYSTEM (Mine, Fish, Hunt, Chop)
+6.  COMBAT SYSTEM
+7.  PET SYSTEM (30 Pets)
+8.  ECONOMY SYSTEM
+9.  REWARD SYSTEM (Daily, Weekly, Monthly)
+10. STORE SYSTEM
+11. DUNGEON & ADVENTURE SYSTEM
+12. STATS & LEVEL PROGRESSION
+13. COMMAND REFERENCE
+
+
+════════════════════════════════════════════════════════════════════════════════
+1️⃣ REGISTRATION & BASIC COMMANDS
+════════════════════════════════════════════════════════════════════════════════
+
+📝 REGISTRASI:
+   Command: .rpg <nama_karakter>
+   Contoh:  .rpg WarriorPro123
+
+   ✅ Syarat nama:
+      • Minimal 3 karakter
+      • Maksimal 20 karakter
+      • Hanya huruf, angka, dan underscore
+      • Tidak boleh spasi
+      • Nama unik (tidak boleh sama dengan player lain)
+
+🎁 STARTER KIT (Setelah registrasi):
+   • 💰 100 Money
+   • ⛏️ Wood Pickaxe (Durability: 50)
+   • 🎣 Wood Fishing Rod (Durability: 40)
+   • 🪓 Wood Axe (Durability: 50)
+   • 🍞 5 Bread
+   • 🍎 3 Apple
+   • 🎲 Random Race
+
+📊 PROFILE:
+   Command: .profile atau .p
+   Menampilkan:
+   • Nama & Ras
+   • Level & EXP
+   • HP, Energy, Mana
+   • Stats (Strength, Defense, Speed, Luck)
+   • Equipment yang dipakai
+   • Active Skills
+   • Money & Bank
+   • Pet aktif
+
+
+════════════════════════════════════════════════════════════════════════════════
+2️⃣ RACE SYSTEM (20 Races)
+════════════════════════════════════════════════════════════════════════════════
+
+Ras diacak saat registrasi dengan weighted probability:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ RARITY          │ CHANCE │ JUMLAH │ DESKRIPSI                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ ⚪ Basic        │ 40%    │ 4 ras  │ Ras starter dengan bonus sederhana      │
+│ 🟢 Common       │ 30%    │ 5 ras  │ Ras umum dengan spesialisasi            │
+│ 🟣 Epic         │ 18%    │ 5 ras  │ Ras kuat dengan ability unik            │
+│ 🔵 Rare         │ 10%    │ 4 ras  │ Ras langka dengan power tinggi          │
+│ 🟡 Ultra Rare   │ 2%     │ 2 ras  │ Ras legendaris dengan kemampuan OP      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════
+⚪ BASIC RACES (40%)
+═══════════════════════════════════════
+
+1. 🧑 HUMAN
+   Element: Neutral ⚪
+   Ability: Quick Learner
+   Bonus: +5% EXP dari semua aktivitas
+   
+   Passive Skills:
+   • Lv.1  - Adaptasi: +5% EXP
+   • Lv.10 - Quick Learner: +10% EXP
+   • Lv.25 - Versatile: +15% All Stats
+   
+   Active Skills:
+   • Lv.5  - Focus: +40% Next Hit (CD: 3, Mana: 10)
+   • Lv.15 - Rally: Team +15% (CD: 5, Mana: 20)
+   • Lv.30 - Limit Break: 2x Damage (CD: 8, Mana: 40)
+
+2. 🧑‍🌾 VILLAGER
+   Element: Earth 🟤
+   Ability: Farmer's Luck
+   Bonus: +10% Food Drop Rate
+   
+   Passive Skills:
+   • Lv.1  - Harvest: +5% Food Drop
+   • Lv.10 - Farmer: +10% Food Drop
+   • Lv.25 - Abundant: +20% Food Drop
+   
+   Active Skills:
+   • Lv.5  - Double Harvest: Double Food Drop (CD: 3, Mana: 10)
+   • Lv.15 - Feast: Team Heal 20% (CD: 5, Mana: 25)
+   • Lv.30 - Abundance: 3x Drops (CD: 10, Mana: 50)
+
+3. 🏃 NOMAD
+   Element: Wind 💨
+   Ability: Wanderer
+   Bonus: -5% Semua Cooldown
+   
+   Passive Skills:
+   • Lv.1  - Wanderer: -5% Cooldown
+   • Lv.10 - Traveler: -10% Cooldown
+   • Lv.25 - Explorer: -15% Cooldown
+   
+   Active Skills:
+   • Lv.5  - Quick Escape: +50% Flee (CD: 2, Mana: 10)
+   • Lv.15 - Swift Strike: Hit 2x (CD: 4, Mana: 20)
+   • Lv.30 - Blitz: Hit 3x (CD: 6, Mana: 40)
+
+4. 👨‍🌾 PEASANT
+   Element: Earth 🟤
+   Ability: Hard Worker
+   Bonus: +10% Work Money
+   
+   Passive Skills:
+   • Lv.1  - Hard Work: +5% Work Money
+   • Lv.10 - Diligent: +10% Work Money
+   • Lv.25 - Tireless: +15% Work Money
+   
+   Active Skills:
+   • Lv.5  - Work Hard: +50% Work (CD: 3, Mana: 10)
+   • Lv.15 - Overtime: No Work Cooldown (CD: 5, Mana: 30)
+   • Lv.30 - Fortune: 2x Money (CD: 10, Mana: 50)
+
+═══════════════════════════════════════
+🟢 COMMON RACES (30%)
+═══════════════════════════════════════
+
+5. 🧝 ELF
+   Element: Nature 🌿
+   Ability: Eagle Eye
+   Bonus: +10% Critical Chance
+   
+   Passive Skills:
+   • Lv.1  - Eagle Eye: +5% Crit
+   • Lv.10 - Precision: +10% Crit
+   • Lv.25 - Deadly Aim: +15% Crit
+   
+   Active Skills:
+   • Lv.5  - Snipe: +60% Crit (CD: 3, Mana: 15)
+   • Lv.15 - Arrow Rain: Hit 2x (CD: 4, Mana: 25)
+   • Lv.30 - Perfect Shot: Guaranteed Crit 3x (CD: 6, Mana: 40)
+
+6. 🧔 DWARF
+   Element: Earth 🟤
+   Ability: Master Miner
+   Bonus: +15% Mining Drop Rate
+   
+   Passive Skills:
+   • Lv.1  - Miner: +5% Ore Drop
+   • Lv.10 - Excavator: +15% Ore Drop
+   • Lv.25 - Master Miner: +25% Ore Drop
+   
+   Active Skills:
+   • Lv.5  - Mine Blast: +50% Ore (CD: 3, Mana: 15)
+   • Lv.15 - Forge: +50% Craft (CD: 5, Mana: 30)
+   • Lv.30 - Masterwork: Legendary Craft (CD: 10, Mana: 60)
+
+7. 👹 ORC
+   Element: Fire 🔥
+   Ability: Brutal Strength
+   Bonus: +10% Strength
+   
+   Passive Skills:
+   • Lv.1  - Brutal: +5% Damage
+   • Lv.10 - Savage: +10% Strength
+   • Lv.25 - Warmonger: +20% Damage
+   
+   Active Skills:
+   • Lv.5  - Rage: +50% DMG, -20% Def (CD: 3, Mana: 15)
+   • Lv.15 - Berserk: 3x DMG saat <30% HP (CD: 5, Mana: 30)
+   • Lv.30 - War Cry: Stun 2 Turns (CD: 6, Mana: 40)
+
+8. 🐺 BEASTKIN
+   Element: Nature 🌿
+   Ability: Wild Instinct
+   Bonus: +10% Hunting Drop Rate
+   
+   Passive Skills:
+   • Lv.1  - Instinct: +5% Hunt Drop
+   • Lv.10 - Predator: +10% Hunt Drop
+   • Lv.25 - Alpha: +20% Hunt Drop
+   
+   Active Skills:
+   • Lv.5  - Pounce: +40% DMG (CD: 3, Mana: 15)
+   • Lv.15 - Feral: +80% DMG (CD: 4, Mana: 25)
+   • Lv.30 - Pack Hunt: Team +40% DMG (CD: 6, Mana: 45)
+
+9. 🧜 MERFOLK
+   Element: Water 💧
+   Ability: Ocean's Gift
+   Bonus: +15% Fishing Drop Rate
+   
+   Passive Skills:
+   • Lv.1  - Swimmer: +5% Fish Drop
+   • Lv.10 - Aquatic: +15% Fish Drop
+   • Lv.25 - Ocean Lord: +25% Fish Drop
+   
+   Active Skills:
+   • Lv.5  - Tidal Wave: AoE Water Damage (CD: 3, Mana: 20)
+   • Lv.15 - Whirlpool: Stun 1 Turn (CD: 5, Mana: 30)
+   • Lv.30 - Tsunami: 1.5x Massive Water AoE (CD: 8, Mana: 50)
+
+═══════════════════════════════════════
+🟣 EPIC RACES (18%)
+═══════════════════════════════════════
+
+10. 🧝‍♂️ DARK ELF
+    Element: Shadow 🌑
+    Ability: Stealth
+    Bonus: +15% Rob Success Rate
+    
+    Passive Skills:
+    • Lv.1  - Stealth: +5% Rob Success
+    • Lv.10 - Shadow: +15% Rob Success
+    • Lv.25 - Assassin: +25% Rob Success
+    
+    Active Skills:
+    • Lv.5  - Backstab: +80% DMG if Stealth (CD: 3, Mana: 15)
+    • Lv.15 - Shadow Step: Dodge Next Attack (CD: 4, Mana: 25)
+    • Lv.30 - Assassinate: Instant Kill <20% HP (CD: 8, Mana: 50)
+
+11. 🧛 VAMPIRE
+    Element: Blood 🩸
+    Ability: Life Steal
+    Bonus: 10% Life Steal dari damage
+    
+    Passive Skills:
+    • Lv.1  - Life Leech: 5% Life Steal
+    • Lv.10 - Blood Bond: 10% Life Steal
+    • Lv.25 - Immortal: 15% Life Steal
+    
+    Active Skills:
+    • Lv.5  - Blood Drain: Steal 30% as HP (CD: 3, Mana: 15)
+    • Lv.15 - Crimson Frenzy: +100% DMG, -10% HP (CD: 5, Mana: 35)
+    • Lv.30 - Embrace: Full Heal on Kill (CD: 10, Mana: 60)
+
+12. 🐺 WEREWOLF
+    Element: Moon 🌙
+    Ability: Lunar Rage
+    Bonus: +20% Strength saat malam
+    
+    Passive Skills:
+    • Lv.1  - Moon Sense: +5% Night Bonus
+    • Lv.10 - Lycanthropy: +15% Night Bonus
+    • Lv.25 - Full Moon: +30% Night Bonus
+    
+    Active Skills:
+    • Lv.5  - Howl: Team +30% (CD: 3, Mana: 20)
+    • Lv.15 - Transform: +50% All Stats (CD: 6, Mana: 40)
+    • Lv.30 - Alpha Roar: +100% All Stats (3 Turns) (CD: 8, Mana: 60)
+
+13. 🧚 FAIRY
+    Element: Light ✨
+    Ability: Blessing
+    Bonus: +10% All Drop Rates
+    
+    Passive Skills:
+    • Lv.1  - Blessing: +5% All Drops
+    • Lv.10 - Lucky: +10% All Drops
+    • Lv.25 - Fortune: +20% All Drops
+    
+    Active Skills:
+    • Lv.5  - Heal Light: Heal 30 HP (CD: 3, Mana: 20)
+    • Lv.15 - Barrier: Block 1 Hit (CD: 5, Mana: 35)
+    • Lv.30 - Miracle: Revive Ally (CD: 10, Mana: 80)
+
+14. 🗿 GOLEM
+    Element: Stone 🪨
+    Ability: Stone Body
+    Bonus: +20% Defense
+    
+    Passive Skills:
+    • Lv.1  - Stone Skin: +10% Defense
+    • Lv.10 - Iron Body: +20% Defense
+    • Lv.25 - Fortress: +35% Defense
+    
+    Active Skills:
+    • Lv.5  - Stone Wall: +100% Defense (CD: 3, Mana: 15)
+    • Lv.15 - Earthquake: AoE Stun (CD: 5, Mana: 35)
+    • Lv.30 - Mountain: Immune 2 Turns (CD: 8, Mana: 60)
+
+═══════════════════════════════════════
+🔵 RARE RACES (10%)
+═══════════════════════════════════════
+
+15. 🐲 DRAGON KIN
+    Element: Fire 🔥
+    Ability: Dragon Blood
+    Bonus: +25% Damage ke Boss
+    
+    Passive Skills:
+    • Lv.1  - Dragon Blood: +10% Fire Damage
+    • Lv.10 - Scales: +15% Defense
+    • Lv.25 - Ancient Power: +25% Boss Damage
+    
+    Active Skills:
+    • Lv.5  - Fire Breath: +60% Fire DMG (CD: 3, Mana: 20)
+    • Lv.15 - Dragon Roar: Fear -30% Enemy (CD: 5, Mana: 35)
+    • Lv.30 - Inferno: 3x Fire AoE (CD: 8, Mana: 60)
+
+16. 👼 ANGEL
+    Element: Holy 👼
+    Ability: Divine Protection
+    Bonus: -25% Death Penalty
+    
+    Passive Skills:
+    • Lv.1  - Grace: -10% Death Penalty
+    • Lv.10 - Divine: -20% Death Penalty
+    • Lv.25 - Salvation: -40% Death Penalty
+    
+    Active Skills:
+    • Lv.5  - Holy Light: Heal 50% (CD: 3, Mana: 25)
+    • Lv.15 - Divine Shield: Team Immune 1 Turn (CD: 6, Mana: 45)
+    • Lv.30 - Judgment: Smite 2x DMG (CD: 8, Mana: 70)
+
+17. 😈 DEMON
+    Element: Dark 😈
+    Ability: Demonic Power
+    Bonus: +20% Critical Damage
+    
+    Passive Skills:
+    • Lv.1  - Dark Pact: +10% Crit Damage
+    • Lv.10 - Hellfire: +20% Crit Damage
+    • Lv.25 - Infernal: +35% Crit Damage
+    
+    Active Skills:
+    • Lv.5  - Hellfire: +80% Dark DMG (CD: 3, Mana: 20)
+    • Lv.15 - Soul Rend: Ignore 50% Defense (CD: 4, Mana: 35)
+    • Lv.30 - Apocalypse: 4x Massive AoE (CD: 10, Mana: 80)
+
+18. 🔥 PHOENIX
+    Element: Fire 🔥
+    Ability: Rebirth
+    Bonus: Auto-revive 1x per hari
+    
+    Passive Skills:
+    • Lv.1  - Ember: 5% Revive Chance
+    • Lv.10 - Rebirth: 10% Revive Chance
+    • Lv.25 - Eternal Flame: Auto Revive (1x/day)
+    
+    Active Skills:
+    • Lv.5  - Flame Wing: +50% Fire (CD: 3, Mana: 20)
+    • Lv.15 - Ash Rebirth: Revive with 50% HP (CD: 8, Mana: 50)
+    • Lv.30 - Supernova: Kill Self, 5x AoE (CD: 15, Mana: 100)
+
+═══════════════════════════════════════
+🟡 ULTRA RARE RACES (2%)
+═══════════════════════════════════════
+
+19. 🌟 CELESTIAL
+    Element: Cosmic 🌌
+    Ability: Cosmic Power
+    Bonus: +30% All Stats
+    
+    Passive Skills:
+    • Lv.1  - Starlight: +15% All Stats
+    • Lv.10 - Cosmic: +25% All Stats
+    • Lv.25 - Astral: +40% All Stats
+    
+    Active Skills:
+    • Lv.5  - Star Strike: +100% Cosmic DMG (CD: 3, Mana: 25)
+    • Lv.15 - Meteor: 2x Cosmic AoE (CD: 6, Mana: 50)
+    • Lv.30 - Big Bang: 10x DMG (1x/day) (CD: 20, Mana: 150)
+
+20. 🕳️ VOID WALKER
+    Element: Void 🕳️
+    Ability: Reality Warp
+    Bonus: +50% Rare Drop Rate
+    
+    Passive Skills:
+    • Lv.1  - Warp: +20% Rare Drop
+    • Lv.10 - Phase: +35% Rare Drop
+    • Lv.25 - Void: +60% Rare Drop
+    
+    Active Skills:
+    • Lv.5  - Warp Strike: Ignore All Defense (CD: 3, Mana: 25)
+    • Lv.15 - Reality Tear: 2x Void DMG (CD: 5, Mana: 45)
+    • Lv.30 - Oblivion: Instant Kill (1x/day) (CD: 25, Mana: 200)
+
+
+════════════════════════════════════════════════════════════════════════════════
+3️⃣ SKILL SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+🔮 PASSIVE SKILLS:
+   • Auto-unlock berdasarkan level
+   • Selalu aktif, tidak perlu digunakan
+   • Stack dengan race bonus
+
+⚡ ACTIVE SKILLS:
+   • Perlu di-equip (max 3 slot)
+   • Membutuhkan Mana untuk digunakan
+   • Memiliki Cooldown dalam turns
+   • Digunakan otomatis saat combat
+
+📚 SHOP SKILLS (Beli di .store skills):
+
+   ACTIVE:
+   • power_strike    - +30% DMG (500 gold)
+   • defend_stance   - +80% Defense (500 gold)
+   • first_aid       - Heal 25 HP (1,000 gold)
+   • power_slash     - +60% DMG, Pierce 30% (2,500 gold)
+
+   PASSIVE:
+   • lucky_charm     - +5% All Drops (1,000 gold)
+   • iron_skin       - +10% Defense (1,200 gold)
+   • swift_feet      - +10% Speed (1,200 gold)
+
+
+════════════════════════════════════════════════════════════════════════════════
+4️⃣ EQUIPMENT SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+🎽 EQUIPMENT SLOTS:
+   • 🗡️ Weapon (Sword, Bow, Staff, Spear)
+   • 🛡️ Armor
+   • 🪖 Helmet
+   • 👢 Boots
+
+📊 EQUIPMENT RARITY:
+   • ⚪ Common    - 1.0x stats
+   • 🟢 Uncommon  - 1.2x stats
+   • 🔵 Rare      - 1.5x stats
+   • 🟣 Epic      - 2.0x stats
+   • 🟡 Legendary - 3.0x stats
+   • 🔴 Ultra     - 5.0x stats
+
+⚙️ COMMANDS:
+   .inventory        - Lihat inventory
+   .equip <item>     - Pakai equipment
+   .unequip <slot>   - Lepas equipment
+
+📦 EQUIPMENT LIST:
+
+   WEAPONS:
+   ┌────────────────────────────────────────────────────┐
+   │ ID              │ Name           │ DMG │ Rarity   │
+   ├────────────────────────────────────────────────────┤
+   │ wood_sword      │ Wood Sword     │ +5  │ Common   │
+   │ iron_sword      │ Iron Sword     │ +12 │ Uncommon │
+   │ steel_sword     │ Steel Sword    │ +20 │ Rare     │
+   │ magic_blade     │ Magic Blade    │ +35 │ Epic     │
+   │ dragon_slayer   │ Dragon Slayer  │ +60 │ Legendary│
+   │ excalibur       │ Excalibur      │ +100│ Ultra    │
+   └────────────────────────────────────────────────────┘
+
+   ARMOR:
+   ┌────────────────────────────────────────────────────┐
+   │ ID              │ Name           │ DEF │ HP+     │
+   ├────────────────────────────────────────────────────┤
+   │ leather_armor   │ Leather Armor  │ +5  │ +10     │
+   │ iron_armor      │ Iron Armor     │ +15 │ +25     │
+   │ steel_plate     │ Steel Plate    │ +30 │ +50     │
+   │ dragon_armor    │ Dragon Armor   │ +60 │ +150    │
+   └────────────────────────────────────────────────────┘
+
+   BOOTS:
+   ┌────────────────────────────────────────────────────┐
+   │ ID              │ Name           │ SPEED │ DEF   │
+   ├────────────────────────────────────────────────────┤
+   │ leather_boots   │ Leather Boots  │ +3    │ +2    │
+   │ iron_boots      │ Iron Boots     │ +5    │ +5    │
+   │ swift_boots     │ Swift Boots    │ +15   │ +3    │
+   │ dragon_boots    │ Dragon Boots   │ +25   │ +15   │
+   └────────────────────────────────────────────────────┘
+
+
+════════════════════════════════════════════════════════════════════════════════
+5️⃣ GATHERING SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+⛏️ MINING (.mine)
+   Cooldown: 30 detik
+   Energy Cost: 5
+   Requires: Pickaxe
+   Race Bonus: Dwarf (+15% ore drop)
+   Pet Bonus: Gatherer pets with mining_bonus
+   
+   DROPS:
+   • 🪨 Stone (40%) - 5 gold
+   • ⚫ Coal (25%) - 10 gold
+   • 🔩 Iron (15%) - 25 gold
+   • 🟠 Copper (10%) - 20 gold
+   • 🥇 Gold (6%) - 50 gold
+   • 💎 Diamond (3%) - 200 gold
+   • 💚 Emerald (1%) - 300 gold
+
+   PICKAXE TIERS:
+   • Tier 1: Wood (+0%) - 100 gold
+   • Tier 2: Stone (+30%) - 300 gold
+   • Tier 3: Iron (+60%) - 800 gold
+   • Tier 4: Gold (+100%) - 2,000 gold
+   • Tier 5: Diamond (+150%) - 5,000 gold
+   • Tier 6: Netherite (+200%) - 15,000 gold
+
+────────────────────────────────────────
+
+🎣 FISHING (.fish)
+   Cooldown: 45 detik
+   Energy Cost: 5
+   Requires: Fishing Rod
+   Race Bonus: Merfolk (+15% fish drop)
+   Pet Bonus: Gatherer pets with fishing_bonus
+   
+   DROPS:
+   • 🐟 Common Fish (30%) - 10 gold
+   • 🐟 Salmon (20%) - 15 gold
+   • 🐟 Tuna (15%) - 25 gold
+   • 🦐 Shrimp (8%) - 30 gold
+   • 🦀 Crab (5%) - 50 gold
+   • 🦞 Lobster (4%) - 75 gold
+   • 🐙 Octopus (3%) - 100 gold
+   • 🦈 Shark (2%) - 200 gold
+   • 🐋 Whale (0.8%) - 500 gold
+   • ✨🐟 Golden Fish (0.2%) - 1,000 gold
+
+────────────────────────────────────────
+
+🏹 HUNTING (.hunt)
+   Cooldown: 3 menit
+   Energy Cost: 15
+   Requires: None (bare hands OK)
+   Race Bonus: Beastkin (+10% hunt drop)
+   
+   ANIMALS:
+   • 🐰 Rabbit (35%) - Raw Meat, Leather
+   • 🦌 Deer (25%) - Raw Meat, Leather, Antler
+   • 🐗 Boar (20%) - Raw Meat, Leather, Tusk
+   • 🐺 Wolf (12%) - Raw Meat, Leather, Wolf Fang
+   • 🐻 Bear (6%) - Raw Meat, Leather, Bear Claw
+   • 🦁 Legendary Beast (2%) - Raw Meat, Leather, Legendary Pelt, Beast Core
+
+────────────────────────────────────────
+
+🪓 CHOPPING (.chop)
+   Cooldown: 3 menit
+   Energy Cost: 10
+   Requires: Axe (optional, better drops with axe)
+   Pet Bonus: Gatherer pets with drop_bonus
+   
+   DROPS:
+   • 🪵 Oak Log (40%)
+   • 🪵 Birch Log (25%)
+   • 🌲 Spruce Log (20%)
+   • 🌳 Dark Oak (10%)
+   • ✨ Magic Wood (4%)
+   • 🌟 Ancient Wood (1%)
+   
+   BONUS DROPS:
+   • 🍎 Apple (15%)
+   • 🥢 Stick (30%)
+   • 🍯 Resin (10%)
+   • 🌿 Nature Essence (3%)
+   • 🐝 Beehive (5%)
+
+
+════════════════════════════════════════════════════════════════════════════════
+6️⃣ COMBAT SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+⚔️ PVP COMBAT (.fight @player)
+   Cooldown: 2 menit
+   
+   Speed-based Turn Order:
+   • Player dengan Speed tertinggi menyerang duluan
+   • Speed = Base Speed + Equipment Bonus + Passive Bonus
+   
+   Damage Formula:
+   • Base Damage = Strength + Weapon Damage + Passive Bonus
+   • Final Damage = Base Damage - (Enemy Defense * 0.5)
+   • Critical Hit = 2x Damage (chance based on race/skills)
+   
+   Win Rewards:
+   • +10-30 EXP
+   • +10% of loser's money (max 500)
+   
+   Lose Penalty:
+   • -10% money (reduced by Angel race)
+
+────────────────────────────────────────
+
+🗺️ ADVENTURE (.adventure)
+   Cooldown: 5 menit
+   
+   Encounters:
+   • 50% - Monster Fight
+   • 30% - Treasure Chest
+   • 20% - Nothing
+
+   Monster Tiers by Level:
+   • Lv.1-5: Goblin, Wolf, Spider
+   • Lv.6-15: Orc, Skeleton, Harpy
+   • Lv.16-30: Elemental, Nature Spirit, Demon
+   • Lv.31-50: Dragon, Void Beast
+   • Lv.51+: Ancient Dragon, World Boss
+
+────────────────────────────────────────
+
+🏰 DUNGEON (.dungeon)
+   Cooldown: 30 menit
+   
+   • Progressive monster waves
+   • Boss at final wave
+   • Better rewards than adventure
+   • Dragon Kin race +25% boss damage
+
+────────────────────────────────────────
+
+⚡ ELEMENT ADVANTAGE:
+   🔥 Fire > 🌿 Nature, 💨 Wind
+   💧 Water > 🔥 Fire, 🪨 Stone
+   🌿 Nature > 💧 Water, 🟤 Earth
+   💨 Wind > 🟤 Earth, 🌿 Nature
+   🌑 Shadow > ✨ Light, 👼 Holy
+   ✨ Light > 🌑 Shadow, 😈 Dark
+   🌌 Cosmic > All (+10% bonus)
+   🕳️ Void > All (+20% bonus)
+
+   Super Effective: 1.25x Damage
+   Not Effective: 0.75x Damage
+
+
+════════════════════════════════════════════════════════════════════════════════
+7️⃣ PET SYSTEM (30 Pets)
+════════════════════════════════════════════════════════════════════════════════
+
+🐾 OVERVIEW:
+   • 30 unique pets across 5 rarity tiers
+   • 4 roles: Attacker, Defender, Support, Gatherer
+   • Evolution system with material requirements
+   • Loyalty & Hunger mechanics
+
+🥚 GETTING PETS:
+   1. Buy eggs from .store pet
+   2. Wait for hatch time or use Incubator
+   3. Hatch with .hatch command
+
+   EGG TYPES:
+   • Basic Egg (50,000) - 1 hour - Common/Rare
+   • Rare Egg (150,000) - 2 hours - Rare/Epic
+   • Legendary Egg (500,000) - 4 hours - Epic/Legendary/Mythical
+
+🎭 PET ROLES:
+
+   ⚔️ ATTACKER - Menyerang musuh setiap turn
+   🛡️ DEFENDER - Menyerap damage untuk player
+   💚 SUPPORT - Heal player secara berkala
+   📦 GATHERER - Bonus drop rate saat gathering
+
+📊 PET RARITY:
+   • ⚪ Common (10 pets) - Max Lv.30
+   • 🟢 Rare (8 pets) - Max Lv.50
+   • 🟣 Epic (6 pets) - Max Lv.70
+   • 🟡 Legendary (4 pets) - Max Lv.90
+   • 🔴 Mythical (2 pets) - Max Lv.100
+
+🐾 PET LIST:
+
+   COMMON PETS (⚪):
+   ┌────────────────────────────────────────────────────────────┐
+   │ ID            │ Name           │ Role      │ Element       │
+   ├────────────────────────────────────────────────────────────┤
+   │ wolf_pup      │ 🐺 Wolf Pup    │ Attacker  │ Neutral       │
+   │ fire_wisp     │ 🔥 Fire Wisp   │ Attacker  │ Fire          │
+   │ baby_turtle   │ 🐢 Baby Turtle │ Defender  │ Water         │
+   │ stone_golem_jr│ 🪨 Stone Golem │ Defender  │ Earth         │
+   │ healing_slime │ 💧 Heal Slime  │ Support   │ Water         │
+   │ forest_sprite │ 🌿 Forest Fey  │ Support   │ Nature        │
+   │ digger_mole   │ 🦔 Digger Mole │ Gatherer  │ Earth (+15% mine) │
+   │ fishing_pelican│🦆 Pelican     │ Gatherer  │ Water (+15% fish) │
+   │ lucky_rabbit  │ 🐰 Lucky Bunny │ Gatherer  │ Neutral (+10% all)│
+   │ shadow_cat    │ 🐱 Shadow Cat  │ Attacker  │ Shadow        │
+   └────────────────────────────────────────────────────────────┘
+
+   RARE PETS (🟢):
+   • 🐺 Dire Wolf (evolves from Wolf Pup)
+   • 🔥 Flame Spirit (evolves from Fire Wisp)
+   • 🦊 Frost Fox
+   • 🐢 Iron Tortoise (evolves from Baby Turtle)
+   • ✨ Holy Slime (evolves from Healing Slime)
+   • 🦉 Moon Owl
+   • 🦡 Cave Badger (+25% mining)
+   • 🦦 Treasure Ferret (+20% rare drops)
+
+   EPIC PETS (🟣):
+   • 🦅 Thunder Hawk
+   • 🔥 Inferno Elemental
+   • 🐆 Phantom Panther
+   • 🗿 Rock Guardian
+   • 🧚 Dryad
+   • 💎 Crystal Badger (+40% mining)
+
+   LEGENDARY PETS (🟡):
+   • 🐺 Alpha Wolf
+   • 🌩️ Storm Phoenix
+   • 🐢 Adamantine Turtle (50% absorb)
+   • 👼 Divine Jelly
+
+   MYTHICAL PETS (🔴):
+   • 🐺 Fenrir (150 power, AoE)
+   • 🐲 Bahamut (200 power, ignore defense)
+
+🔄 EVOLUTION:
+   • Requires reaching specific level
+   • Requires materials (essence, stones, cores)
+   • Use .evolution to check requirements
+   • Use .evolution confirm to evolve
+
+   Evolution Chain Example:
+   Wolf Pup → Dire Wolf (Lv.15) → Alpha Wolf (Lv.40) → Fenrir (Lv.60)
+
+🍖 PET CARE:
+   • Hunger decreases over time
+   • Low hunger = reduced effectiveness
+   • Feed with .feed <food_id>
+   • Low loyalty = pet refuses to help
+
+📜 PET COMMANDS:
+   .pet              - View all pets
+   .pet info <no>    - Pet details
+   .pet equip <no>   - Make pet active
+   .pet unequip      - Store pet
+   .pet rename <name>- Rename pet
+   .pet release <no> - Release pet
+   .feed <food>      - Feed active pet
+   .hatch            - Hatch ready eggs
+   .evolution        - Check evolution
+   .evolution confirm- Evolve pet
+
+
+════════════════════════════════════════════════════════════════════════════════
+8️⃣ ECONOMY SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+💰 CURRENCY:
+   • Money (Wallet) - Untuk transaksi sehari-hari
+   • Bank - Penyimpanan aman (tidak hilang saat kalah duel)
+
+💼 EARNING MONEY:
+   • .work - Bekerja (20-200 gold, +Peasant bonus)
+   • .mine - Jual hasil mining
+   • .fish - Jual hasil fishing
+   • .hunt - Jual hasil hunting
+   • .sell <item> <qty> - Jual material
+   • .daily - Daily reward
+   • .weekly - Weekly reward
+   • .monthly - Monthly reward
+   • .rob @user - Merampok player (risky!)
+
+🏦 BANKING:
+   .deposit <amount> - Simpan ke bank
+   .deposit all      - Simpan semua
+   .withdraw <amount>- Tarik dari bank
+
+💸 TRANSFER:
+   .transfer @user <amount> - Kirim uang ke player lain
+
+
+════════════════════════════════════════════════════════════════════════════════
+9️⃣ REWARD SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+🎁 DAILY REWARD (.daily)
+   Cooldown: 24 jam
+   
+   Base Reward: 500-1,500 gold
+   Streak Bonus: +10% per hari (max 7 hari)
+   Random Item: Food, Crate, atau Resource
+   
+   Streak System:
+   • Claim setiap hari untuk meningkatkan streak
+   • Max streak: 7 hari = +70% bonus
+   • Streak reset jika tidak claim 2 hari berturut-turut
+
+────────────────────────────────────────
+
+📅 WEEKLY REWARD (.weekly)
+   Cooldown: 7 hari
+   
+   Rewards:
+   • 5,000-15,000 gold
+   • 1 Rare Crate
+   • Bonus EXP
+
+────────────────────────────────────────
+
+📆 MONTHLY REWARD (.monthly)
+   Cooldown: 30 hari
+   
+   Rewards:
+   • 25,000-50,000 gold
+   • 1 Epic Crate
+   • 1 Legendary Crate
+   • Large EXP bonus
+
+
+════════════════════════════════════════════════════════════════════════════════
+🔟 STORE SYSTEM
+════════════════════════════════════════════════════════════════════════════════
+
+🏪 STORE CATEGORIES:
+
+   .store menu     - Lihat semua kategori
+   .store tools    - Pickaxe, Fishing Rod, Axe
+   .store weapons  - Senjata
+   .store armor    - Armor
+   .store boots    - Sepatu
+   .store helmets  - Helm
+   .store food     - Makanan & Potion
+   .store skills   - Skill Books
+   .store pet      - Pet Eggs & Food
+
+💰 BUYING & SELLING:
+   .buy <item> [qty]   - Beli item
+   .sell <item> <qty>  - Jual material/fish
+
+🔧 TOOLS:
+
+   PICKAXE:
+   • pickaxe_wood (100) - Tier 1
+   • pickaxe_stone (300) - Tier 2
+   • pickaxe_iron (800) - Tier 3
+   • pickaxe_gold (2,000) - Tier 4
+   • pickaxe_diamond (5,000) - Tier 5
+   • pickaxe_netherite (15,000) - Tier 6
+
+   FISHING ROD:
+   • rod_wood (80) - Tier 1
+   • rod_bamboo (250) - Tier 2
+   • rod_iron (700) - Tier 3
+   • rod_golden (1,800) - Tier 4
+   • rod_magic (4,500) - Tier 5
+   • rod_legendary (12,000) - Tier 6
+
+   AXE:
+   • axe_wood (80) - Tier 1
+   • axe_stone (250) - Tier 2
+   • axe_iron (600) - Tier 3
+
+🍞 FOOD:
+   • bread (20) - Heal 15 HP
+   • apple (30) - Heal 20 HP
+   • cooked_meat (50) - Heal 35 HP
+   • golden_apple (500) - Heal 100 HP
+   • potion_health (150) - Heal 50 HP
+   • potion_energy (100) - +50 Energy
+
+🐾 PET ITEMS:
+   • basic_egg (50,000) - Common/Rare pet
+   • rare_egg (150,000) - Rare/Epic pet
+   • legendary_egg (500,000) - Epic/Legendary/Mythical pet
+   • pet_food_basic (100) - +20% hunger, +5% loyalty
+   • pet_food_premium (500) - +50% hunger, +15% loyalty
+   • incubator (1,000,000) - Instant hatch
+
+
+════════════════════════════════════════════════════════════════════════════════
+1️⃣1️⃣ DUNGEON & ADVENTURE
+════════════════════════════════════════════════════════════════════════════════
+
+🗺️ ADVENTURE (.adventure, .adv)
+   Cooldown: 5 menit
+   
+   Random encounters:
+   • Fight monsters appropriate to your level
+   • Find treasure chests
+   • Chance to encounter rare events
+
+🏰 DUNGEON (.dungeon)
+   Cooldown: 30 menit
+   
+   • Multiple waves of monsters
+   • Boss fight at the end
+   • Better rewards than adventure
+   • Scales with player level
+
+
+════════════════════════════════════════════════════════════════════════════════
+1️⃣2️⃣ STATS & LEVEL PROGRESSION
+════════════════════════════════════════════════════════════════════════════════
+
+📈 LEVEL SYSTEM:
+   • Max Level: 100
+   • EXP Formula: 100 * (level ^ 1.5)
+   
+   Level Up Bonuses:
+   • +10 Max HP per level
+   • +5 Max Energy per level
+   • +3 Max Mana per level
+   • Unlock new passive/active skills
+
+📊 BASE STATS:
+   • Strength (STR): Damage dalam combat
+   • Defense (DEF): Mengurangi damage diterima
+   • Speed (SPD): Menentukan turn order
+   • Luck (LCK): Meningkatkan drop rate
+   • Max HP: Total hit points
+   • Max Energy: Untuk gathering
+   • Max Mana: Untuk skill aktif
+
+⬆️ STAT SCALING:
+   • Max HP = 100 + (Level - 1) * 10
+   • Max Energy = 100 + (Level - 1) * 5
+   • Max Mana = 50 + (Level - 1) * 3
+
+
+════════════════════════════════════════════════════════════════════════════════
+1️⃣3️⃣ COMMAND REFERENCE
+════════════════════════════════════════════════════════════════════════════════
+
+📌 BASIC COMMANDS:
+   .rpg <nama>       - Register
+   .profile / .p     - View profile
+   .inventory / .inv - View inventory
+   .balance / .bal   - Check money
+
+⚔️ COMBAT:
+   .fight @user      - PvP battle
+   .adventure / .adv - Random encounter
+   .dungeon          - Dungeon run
+
+⛏️ GATHERING:
+   .mine             - Mining
+   .fish             - Fishing
+   .hunt             - Hunting
+   .chop             - Wood cutting
+
+💰 ECONOMY:
+   .work             - Work for money
+   .rob @user        - Rob player (risky)
+   .daily            - Daily reward
+   .weekly           - Weekly reward
+   .monthly          - Monthly reward
+   .deposit <amt>    - Bank deposit
+   .withdraw <amt>   - Bank withdraw
+   .transfer @user   - Send money
+
+🏪 STORE:
+   .store            - View store
+   .buy <item>       - Buy item
+   .sell <item> <qty>- Sell item
+
+⚙️ EQUIPMENT:
+   .equip <item>     - Equip item
+   .unequip <slot>   - Unequip item
+   .repair <tool>    - Repair tool
+
+⚡ SKILLS:
+   .skills           - View skills
+   .equipskill <id>  - Equip active skill
+   .unequipskill <id>- Unequip skill
+
+🐾 PETS:
+   .pet              - View pets
+   .pet info <no>    - Pet details
+   .pet equip <no>   - Make active
+   .pet unequip      - Store pet
+   .pet rename <name>- Rename
+   .pet release <no> - Release
+   .feed <food>      - Feed pet
+   .hatch            - Hatch eggs
+   .evolution        - Check evolution
+
+📊 OTHER:
+   .heal <item>      - Use healing item
+   .leaderboard / .lb- View rankings
+
+🔧 ADMIN ONLY:
+   .setras @user <race> - Set player race
+   .addequipment @user <item> - Give equipment
+
+
+════════════════════════════════════════════════════════════════════════════════
+📁 FILE STRUCTURE
+════════════════════════════════════════════════════════════════════════════════
+
+lib/rpg/
+├── index.js          - Main exports
+├── database.js       - User data management
+├── settings.js       - RPG toggle settings
+├── constants.js      - Game constants & drops
+├── races.js          - 20 race definitions
+├── skills.js         - Passive & active skills
+├── equipment.js      - Weapons, armor, etc.
+├── combat.js         - Combat logic & monsters
+├── mining.js         - Mining system
+├── fishing.js        - Fishing system
+├── pets.js           - 30 pet definitions
+├── evolution.js      - Pet evolution logic
+└── user.js           - User helper functions
+
+plugins/RPG/
+├── register.js       - .rpg command
+├── profile.js        - .profile command
+├── inventory.js      - .inventory command
+├── balance.js        - .balance command
+├── fight.js          - .fight command
+├── adventure.js      - .adventure command
+├── dungeon.js        - .dungeon command
+├── mine.js           - .mine command
+├── fish.js           - .fish command
+├── hunt.js           - .hunt command
+├── chop.js           - .chop command
+├── work.js           - .work command
+├── rob.js            - .rob command
+├── daily.js          - .daily command
+├── weekly.js         - .weekly command
+├── monthly.js        - .monthly command
+├── deposit.js        - .deposit command
+├── withdraw.js       - .withdraw command
+├── transfer.js       - .transfer command
+├── store.js          - .store/.buy/.sell
+├── equip.js          - .equip/.unequip
+├── heal.js           - .heal command
+├── skills.js         - .skills command
+├── pet.js            - Pet commands
+├── leaderboard.js    - .leaderboard
+├── setras.js         - Admin: .setras
+└── addequipment.js   - Admin: .addequipment
+
+
+════════════════════════════════════════════════════════════════════════════════
+                               END OF DOCUMENT
+════════════════════════════════════════════════════════════════════════════════

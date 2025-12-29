@@ -68,6 +68,7 @@ async function handle(sock, messageInfo) {
     // Process withdraw
     rpgDB.decrementField(sender, "bank", amount);
     rpgDB.incrementField(sender, "money", amount);
+    await rpgDB.save();
 
     const newMoney = user.money + amount;
     const newBank = user.bank - amount;

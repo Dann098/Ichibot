@@ -10,6 +10,7 @@
 import { rpgDB, formatNumber, formatDuration, FISHING_ROD_TIERS, checkRPGEnabled } from "../../lib/rpg/index.js";
 import { rollFishingDrops, formatFishingDrops, calculateFishingExp } from "../../lib/rpg/fishing.js";
 import { calculatePassiveEffects } from "../../lib/rpg/skills.js";
+import { getPet, getGathererBonus } from "../../lib/rpg/pets.js";
 
 const COOLDOWN = 45 * 1000; // 45 detik
 
@@ -75,8 +76,29 @@ async function handle(sock, messageInfo) {
 
     // Get bonuses from race/skills
     const passiveEffects = calculatePassiveEffects(user.race?.id, user.level, user.skills?.passives || []);
-    const fishBonus = passiveEffects.fishDrop || 0;
+    let fishBonus = passiveEffects.fishDrop || 0;
     const luckBonus = (user.luck || 0) + (passiveEffects.luck || 0) * 100 + (passiveEffects.allDrop || 0) * 100;
+
+    // Add Merfolk race bonus
+    if (user.race?.bonus?.fishDropMultiplier) {
+        fishBonus += user.race.bonus.fishDropMultiplier - 1;
+    }
+
+    // Add pet gatherer bonus
+    let petBonusText = "";
+    const pets = user.pets || [];
+    const activePetIdx = user.activePet;
+    if (activePetIdx !== null && activePetIdx !== undefined && pets[activePetIdx]) {
+        const petData = pets[activePetIdx];
+        const petDef = getPet(petData.id);
+        if (petDef) {
+            const petBonus = getGathererBonus(petData, petDef, "fishing");
+            if (petBonus > 0) {
+                fishBonus += petBonus;
+                petBonusText = `\n${petDef.emoji} Pet Bonus: +${Math.round(petBonus * 100)}%`;
+            }
+        }
+    }
 
     // Roll drops
     const drops = rollFishingDrops(luckBonus, rod.tier || 1, fishBonus);
@@ -111,6 +133,8 @@ async function handle(sock, messageInfo) {
     if (newLevel > user.level) {
         response += `\n\n🎉 *LEVEL UP!* Lv.${user.level} → Lv.${newLevel}`;
     }
+
+    if (petBonusText) response += petBonusText;
 
     await sock.sendMessage(remoteJid, { text: response }, { quoted: message });
 }

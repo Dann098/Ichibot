@@ -85,7 +85,7 @@ async function handle(sock, messageInfo) {
         } else if (item.type === "crate") {
             rpgDB.incrementField(sender, `crates.${item.item}`, item.amount);
         } else if (item.type === "resource") {
-            rpgDB.incrementField(sender, `resources.${item.item}`, item.amount);
+            rpgDB.incrementField(sender, `materials.${item.item}`, item.amount);
         }
     };
 
@@ -95,6 +95,9 @@ async function handle(sock, messageInfo) {
 
     // Set cooldown 30 hari
     setCooldown(sender, "monthly", MONTHLY_COOLDOWN);
+
+    // Save database
+    await rpgDB.save();
 
     const response = `
 ╭───「 🌟 *MONTHLY REWARD* 」───

@@ -108,6 +108,20 @@ async function handle(sock, messageInfo) {
 │ 💰 Money: ${formatNumber(user.money)}
 │ 🏦 Bank: ${formatNumber(user.bank || 0)}
 │ 
+├────「 🐾 *PET* 」────
+│ 
+│ ${(() => {
+            const pets = user.pets || [];
+            const activePetIdx = user.activePet;
+            if (activePetIdx !== null && activePetIdx !== undefined && pets[activePetIdx]) {
+                const petData = pets[activePetIdx];
+                return `🐾 Active: ${petData.nickname || petData.id} Lv.${petData.level}
+│ 💕 Loyalty: ${petData.loyalty}% | 🍖 Hunger: ${petData.hunger}%`;
+            }
+            return "❌ Tidak ada pet aktif";
+        })()}
+│ 📦 Total: ${(user.pets || []).length} pet | 🥚 ${(user.eggs || []).length} telur
+│ 
 ╰───────────────────`.trim();
 
     await sock.sendMessage(

@@ -12,6 +12,28 @@ import { isRegistered, rpgDB, formatNumber } from "../../lib/rpg/index.js";
 // Medal emoji untuk top 3
 const MEDALS = ["🥇", "🥈", "🥉"];
 
+// MMR Rank tiers
+const MMR_RANKS = [
+    { name: "Iron", emoji: "🪨", min: 0, max: 499 },
+    { name: "Bronze", emoji: "🟤", min: 500, max: 999 },
+    { name: "Silver", emoji: "⚪", min: 1000, max: 1499 },
+    { name: "Gold", emoji: "🟡", min: 1500, max: 1999 },
+    { name: "Platinum", emoji: "🔵", min: 2000, max: 2499 },
+    { name: "Diamond", emoji: "💎", min: 2500, max: 2999 },
+    { name: "Master", emoji: "🟣", min: 3000, max: 3499 },
+    { name: "Grandmaster", emoji: "🔴", min: 3500, max: 3999 },
+    { name: "Challenger", emoji: "👑", min: 4000, max: Infinity },
+];
+
+function getRank(mmr) {
+    for (const rank of MMR_RANKS) {
+        if (mmr >= rank.min && mmr <= rank.max) {
+            return rank;
+        }
+    }
+    return MMR_RANKS[0];
+}
+
 async function handle(sock, messageInfo) {
     const { remoteJid, message, sender, content } = messageInfo;
 
@@ -36,6 +58,9 @@ async function handle(sock, messageInfo) {
     } else if (arg === "exp" || arg === "xp") {
         type = "exp";
         title = "📈 EXP TERTINGGI";
+    } else if (arg === "mmr" || arg === "rank" || arg === "pvp") {
+        type = "mmr";
+        title = "⚔️ MMR RANKING";
     }
 
     // Get all users
@@ -59,6 +84,8 @@ async function handle(sock, messageInfo) {
             if (b.level !== a.level) return b.level - a.level;
             return b.exp - a.exp; // Jika level sama, bandingkan exp
         });
+    } else if (type === "mmr") {
+        sortedUsers = allUsers.sort((a, b) => (b.mmr || 1000) - (a.mmr || 1000));
     } else {
         sortedUsers = allUsers.sort((a, b) => b.exp - a.exp);
     }
@@ -82,6 +109,12 @@ async function handle(sock, messageInfo) {
             value = formatNumber(user.money + user.bank);
         } else if (type === "level") {
             value = `Lv.${user.level} (${formatNumber(user.exp)} XP)`;
+        } else if (type === "mmr") {
+            const mmr = user.mmr || 1000;
+            const rank = getRank(mmr);
+            const wins = user.stats?.duelsWon || 0;
+            const losses = user.stats?.duelsLost || 0;
+            value = `${rank.emoji} ${rank.name} - ${mmr} MMR (${wins}W/${losses}L)`;
         } else {
             value = formatNumber(user.exp);
         }
@@ -114,7 +147,8 @@ ${leaderboardText}${yourPosition}
 ╰───────────────────
 
 _Ketik .lb level - Top level_
-_Ketik .lb exp - Top exp_`.trim();
+_Ketik .lb exp - Top exp_
+_Ketik .lb mmr - Top MMR/PvP_`.trim();
 
     await sock.sendMessage(
         remoteJid,

@@ -98,6 +98,9 @@ async function handle(sock, messageInfo) {
     // Set cooldown 24 jam
     setCooldown(sender, "daily", COOLDOWNS.daily);
 
+    // Save database
+    await rpgDB.save();
+
     // Streak emoji
     const streakEmoji = streak >= 7 ? "🔥" : "📆";
     const streakBar = "🟢".repeat(Math.min(streak, 7)) + "⚫".repeat(7 - Math.min(streak, 7));

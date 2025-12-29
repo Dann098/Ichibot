@@ -10,6 +10,7 @@
 import { rpgDB, formatNumber, formatDuration, PICKAXE_TIERS, checkRPGEnabled } from "../../lib/rpg/index.js";
 import { rollMiningDrops, formatMiningDrops, calculateMiningExp } from "../../lib/rpg/mining.js";
 import { calculatePassiveEffects } from "../../lib/rpg/skills.js";
+import { getPet, getGathererBonus } from "../../lib/rpg/pets.js";
 
 const COOLDOWN = 30 * 1000; // 30 detik
 
@@ -75,8 +76,24 @@ async function handle(sock, messageInfo) {
 
     // Get bonuses from race/skills
     const passiveEffects = calculatePassiveEffects(user.race?.id, user.level, user.skills?.passives || []);
-    const oreBonus = passiveEffects.oreDrop || 0;
+    let oreBonus = passiveEffects.oreDrop || 0;
     const luckBonus = (user.luck || 0) + (passiveEffects.luck || 0) * 100 + (passiveEffects.allDrop || 0) * 100;
+
+    // Add pet gatherer bonus
+    let petBonusText = "";
+    const pets = user.pets || [];
+    const activePetIdx = user.activePet;
+    if (activePetIdx !== null && activePetIdx !== undefined && pets[activePetIdx]) {
+        const petData = pets[activePetIdx];
+        const petDef = getPet(petData.id);
+        if (petDef) {
+            const petBonus = getGathererBonus(petData, petDef, "mining");
+            if (petBonus > 0) {
+                oreBonus += petBonus;
+                petBonusText = `\n${petDef.emoji} Pet Bonus: +${Math.round(petBonus * 100)}%`;
+            }
+        }
+    }
 
     // Roll drops
     const drops = rollMiningDrops(luckBonus, pickaxe.tier || 1, oreBonus);
@@ -111,6 +128,8 @@ async function handle(sock, messageInfo) {
     if (newLevel > user.level) {
         response += `\n\n🎉 *LEVEL UP!* Lv.${user.level} → Lv.${newLevel}`;
     }
+
+    if (petBonusText) response += petBonusText;
 
     await sock.sendMessage(remoteJid, { text: response }, { quoted: message });
 }

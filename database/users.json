@@ -1,438 +1,1318 @@
 {
-    "00c7dcd697a7983219b64cae58a": {
-        "username": "user_6283120933704@s.whatsapp.net",
-        "aliases": [
-            "6283120933704@s.whatsapp.net",
-            "39991061311597@lid"
-        ],
-        "money": 30523,
-        "limit": 0,
-        "level_cache": 3,
-        "level": 5,
-        "role": "user",
-        "achievement": "gamers",
-        "status": "active",
-        "afk": {
-            "lastchat": 0,
-            "alasan": null
-        },
-        "createdAt": "2025-12-28T11:49:37.290Z",
-        "updatedAt": "2025-12-28T11:51:06.352Z",
-        "rpg": {
-            "registered": true,
-            "name": "ichi",
-            "registeredAt": "2025-12-28T11:49:37.294Z",
-            "exp": 147,
-            "health": 100,
-            "maxHealth": 140,
-            "energy": 100,
-            "maxEnergy": 120,
-            "strength": 10,
-            "defense": 5,
-            "bank": 0,
-            "resources": {
-                "wood": 0,
-                "stone": 0,
-                "iron": 0,
-                "gold": 0,
-                "diamond": 0,
-                "coal": 0,
-                "copper": 0,
-                "emerald": 0
-            },
-            "fish": {
-                "common_fish": 0,
-                "salmon": 0,
-                "tuna": 0,
-                "cod": 0,
-                "pufferfish": 0,
-                "clownfish": 0,
-                "shark": 0,
-                "whale": 0,
-                "golden_fish": 0,
-                "octopus": 0,
-                "squid": 0,
-                "crab": 0,
-                "lobster": 0,
-                "shrimp": 0
-            },
-            "animals": {
-                "rabbit": 0,
-                "chicken": 0,
-                "deer": 0,
-                "boar": 0,
-                "wolf": 0,
-                "bear": 0,
-                "tiger": 0,
-                "lion": 0,
-                "elephant": 0,
-                "dragon": 0
-            },
-            "food": {
-                "raw_meat": 0,
-                "raw_fish": 0,
-                "raw_chicken": 0,
-                "cooked_meat": 0,
-                "cooked_fish": 0,
-                "cooked_chicken": 0,
-                "bread": 5,
-                "apple": 3,
-                "golden_apple": 0,
-                "potion_health": 0,
-                "potion_energy": 0,
-                "potion_strength": 0
-            },
-            "tools": {
-                "pickaxe": {
-                    "owned": true,
-                    "tier": 1,
-                    "durability": 50,
-                    "maxDurability": 50
-                },
-                "axe": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0
-                },
-                "fishingrod": {
-                    "owned": true,
-                    "tier": 1,
-                    "durability": 40,
-                    "maxDurability": 40
-                },
-                "sword": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0,
-                    "damage": 0
-                },
-                "bow": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0,
-                    "damage": 0
-                },
-                "armor": {
-                    "helmet": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "chestplate": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "leggings": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "boots": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    }
-                }
-            },
-            "pets": {
-                "active": null,
-                "owned": []
-            },
-            "crates": {
-                "common_crate": 0,
-                "rare_crate": 3,
-                "epic_crate": 1,
-                "legendary_crate": 1,
-                "mythic_crate": 0
-            },
-            "cooldowns": {
-                "mine": 0,
-                "chop": 0,
-                "fish": 0,
-                "hunt": 0,
-                "adventure": 0,
-                "daily": 0,
-                "weekly": 0,
-                "monthly": 1769514613774,
-                "work": 0,
-                "crime": 0,
-                "rob": 0,
-                "duel": 0,
-                "heal": 0,
-                "cook": 0,
-                "craft": 0,
-                "trade": 0,
-                "pet_feed": 0,
-                "pet_train": 0,
-                "dungeon": 0,
-                "boss": 0
-            },
-            "stats": {
-                "totalMined": 0,
-                "totalChopped": 0,
-                "totalFished": 0,
-                "totalHunted": 0,
-                "totalKills": 0,
-                "totalDeaths": 0,
-                "totalEarned": 30423,
-                "totalSpent": 0,
-                "totalDuels": 0,
-                "duelsWon": 0,
-                "duelsLost": 0,
-                "bossKills": 0,
-                "dungeonClears": 0
-            },
-            "achievements": [],
-            "quests": {
-                "active": [],
-                "completed": []
-            },
-            "guild": {
-                "id": null,
-                "role": null,
-                "joinedAt": null
-            },
-            "race": {
-                "id": "orc",
-                "name": "Orc",
-                "rarity": "common",
-                "element": "fire",
-                "ability": "Kekuatan Brutal",
-                "bonus": {
-                    "strengthBonus": 0.1
-                },
-                "bonusText": "+10% Strength"
-            }
-        }
+  "00c7dcd697a7983219b64cae58a": {
+    "username": "user_6283120933704@s.whatsapp.net",
+    "aliases": [
+      "6283120933704@s.whatsapp.net",
+      "39991061311597@lid"
+    ],
+    "money": 29773,
+    "limit": 0,
+    "level_cache": 74,
+    "level": 5,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
     },
-    "4ae21c62802e291819b64cb15c8": {
-        "username": "user_62895384980770@s.whatsapp.net",
-        "aliases": [
-            "62895384980770@s.whatsapp.net",
-            "206484965204005@lid"
-        ],
-        "money": 45358,
-        "limit": 0,
-        "level_cache": 2,
-        "level": 8,
-        "role": "user",
-        "achievement": "gamers",
-        "status": "active",
-        "afk": {
-            "lastchat": 0,
-            "alasan": null
+    "createdAt": "2025-12-28T11:49:37.290Z",
+    "updatedAt": "2025-12-29T01:41:18.301Z",
+    "rpg": {
+      "registered": true,
+      "name": "ichi",
+      "registeredAt": "2025-12-28T11:49:37.294Z",
+      "exp": 227,
+      "health": 79,
+      "maxHealth": 140,
+      "energy": 100,
+      "maxEnergy": 120,
+      "strength": 10,
+      "defense": 5,
+      "bank": 0,
+      "resources": {
+        "wood": 0,
+        "stone": 0,
+        "iron": 0,
+        "gold": 0,
+        "diamond": 0,
+        "coal": 0,
+        "copper": 0,
+        "emerald": 0
+      },
+      "fish": {
+        "common_fish": 0,
+        "salmon": 0,
+        "tuna": 0,
+        "cod": 0,
+        "pufferfish": 0,
+        "clownfish": 0,
+        "shark": 0,
+        "whale": 0,
+        "golden_fish": 0,
+        "octopus": 0,
+        "squid": 0,
+        "crab": 0,
+        "lobster": 0,
+        "shrimp": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 4,
+        "apple": 3,
+        "golden_apple": 0,
+        "potion_health": 4,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
         },
-        "createdAt": "2025-12-28T11:49:49.640Z",
-        "updatedAt": "2025-12-28T11:51:16.859Z",
-        "rpg": {
-            "registered": true,
-            "name": "hrmwj",
-            "registeredAt": "2025-12-28T11:49:49.641Z",
-            "exp": 1013,
-            "health": 100,
-            "maxHealth": 170,
-            "energy": 100,
-            "maxEnergy": 135,
-            "strength": 10,
-            "defense": 5,
-            "bank": 0,
-            "resources": {
-                "wood": 0,
-                "stone": 0,
-                "iron": 0,
-                "gold": 0,
-                "diamond": 0,
-                "coal": 0,
-                "copper": 0,
-                "emerald": 5
-            },
-            "fish": {
-                "common_fish": 0,
-                "salmon": 0,
-                "tuna": 0,
-                "cod": 0,
-                "pufferfish": 0,
-                "clownfish": 0,
-                "shark": 0,
-                "whale": 0,
-                "golden_fish": 0,
-                "octopus": 0,
-                "squid": 0,
-                "crab": 0,
-                "lobster": 0,
-                "shrimp": 0
-            },
-            "animals": {
-                "rabbit": 0,
-                "chicken": 0,
-                "deer": 0,
-                "boar": 0,
-                "wolf": 0,
-                "bear": 0,
-                "tiger": 0,
-                "lion": 0,
-                "elephant": 0,
-                "dragon": 0
-            },
-            "food": {
-                "raw_meat": 0,
-                "raw_fish": 0,
-                "raw_chicken": 0,
-                "cooked_meat": 0,
-                "cooked_fish": 0,
-                "cooked_chicken": 0,
-                "bread": 5,
-                "apple": 3,
-                "golden_apple": 0,
-                "potion_health": 0,
-                "potion_energy": 0,
-                "potion_strength": 0
-            },
-            "tools": {
-                "pickaxe": {
-                    "owned": true,
-                    "tier": 1,
-                    "durability": 50,
-                    "maxDurability": 50
-                },
-                "axe": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0
-                },
-                "fishingrod": {
-                    "owned": true,
-                    "tier": 1,
-                    "durability": 40,
-                    "maxDurability": 40
-                },
-                "sword": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0,
-                    "damage": 0
-                },
-                "bow": {
-                    "owned": false,
-                    "tier": 0,
-                    "durability": 0,
-                    "maxDurability": 0,
-                    "damage": 0
-                },
-                "armor": {
-                    "helmet": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "chestplate": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "leggings": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    },
-                    "boots": {
-                        "owned": false,
-                        "tier": 0,
-                        "durability": 0,
-                        "maxDurability": 0,
-                        "defense": 0
-                    }
-                }
-            },
-            "pets": {
-                "active": null,
-                "owned": []
-            },
-            "crates": {
-                "common_crate": 0,
-                "rare_crate": 3,
-                "epic_crate": 1,
-                "legendary_crate": 0,
-                "mythic_crate": 0
-            },
-            "cooldowns": {
-                "mine": 0,
-                "chop": 0,
-                "fish": 0,
-                "hunt": 0,
-                "adventure": 0,
-                "daily": 0,
-                "weekly": 0,
-                "monthly": 1769514621058,
-                "work": 0,
-                "crime": 0,
-                "rob": 0,
-                "duel": 0,
-                "heal": 0,
-                "cook": 0,
-                "craft": 0,
-                "trade": 0,
-                "pet_feed": 0,
-                "pet_train": 0,
-                "dungeon": 0,
-                "boss": 0
-            },
-            "stats": {
-                "totalMined": 0,
-                "totalChopped": 0,
-                "totalFished": 0,
-                "totalHunted": 0,
-                "totalKills": 0,
-                "totalDeaths": 0,
-                "totalEarned": 45258,
-                "totalSpent": 0,
-                "totalDuels": 0,
-                "duelsWon": 0,
-                "duelsLost": 0,
-                "bossKills": 0,
-                "dungeonClears": 0
-            },
-            "achievements": [],
-            "quests": {
-                "active": [],
-                "completed": []
-            },
-            "guild": {
-                "id": null,
-                "role": null,
-                "joinedAt": null
-            },
-            "race": {
-                "id": "peasant",
-                "name": "Peasant",
-                "rarity": "basic",
-                "element": "earth",
-                "ability": "Pekerja Keras",
-                "bonus": {
-                    "workMoneyMultiplier": 1.1
-                },
-                "bonusText": "+10% Work money"
-            }
+        "axe": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "sword": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0,
+          "damage": 0
+        },
+        "bow": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0,
+          "damage": 0
+        },
+        "armor": {
+          "helmet": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "chestplate": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "leggings": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "boots": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          }
         }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 3,
+        "epic_crate": 1,
+        "legendary_crate": 1,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 1766968343781,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 1769514613774,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 1766968551797,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 1766969868052,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 30423,
+        "totalSpent": 0,
+        "totalDuels": 1,
+        "duelsWon": 0,
+        "duelsLost": 1,
+        "bossKills": 0,
+        "dungeonClears": 1
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "race": {
+        "id": "orc",
+        "name": "Orc",
+        "rarity": "common",
+        "element": "fire",
+        "ability": "Kekuatan Brutal",
+        "bonus": {
+          "strengthBonus": 0.1
+        },
+        "bonusText": "+10% Strength"
+      },
+      "skills": {
+        "active": [
+          "rage"
+        ]
+      }
     }
+  },
+  "4ae21c62802e291819b64cb15c8": {
+    "username": "user_62895384980770@s.whatsapp.net",
+    "aliases": [
+      "62895384980770@s.whatsapp.net",
+      "206484965204005@lid"
+    ],
+    "money": 45358,
+    "limit": 0,
+    "level_cache": 3,
+    "level": 8,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-28T11:49:49.640Z",
+    "updatedAt": "2025-12-29T00:25:51.798Z",
+    "rpg": {
+      "registered": true,
+      "name": "hrmwj",
+      "registeredAt": "2025-12-28T11:49:49.641Z",
+      "exp": 1088,
+      "health": 26,
+      "maxHealth": 170,
+      "energy": 100,
+      "maxEnergy": 135,
+      "strength": 10,
+      "defense": 5,
+      "bank": 0,
+      "resources": {
+        "wood": 0,
+        "stone": 0,
+        "iron": 0,
+        "gold": 0,
+        "diamond": 0,
+        "coal": 0,
+        "copper": 0,
+        "emerald": 5
+      },
+      "fish": {
+        "common_fish": 0,
+        "salmon": 0,
+        "tuna": 0,
+        "cod": 0,
+        "pufferfish": 0,
+        "clownfish": 0,
+        "shark": 0,
+        "whale": 0,
+        "golden_fish": 0,
+        "octopus": 0,
+        "squid": 0,
+        "crab": 0,
+        "lobster": 0,
+        "shrimp": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 5,
+        "apple": 3,
+        "golden_apple": 0,
+        "potion_health": 0,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        },
+        "axe": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "sword": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0,
+          "damage": 0
+        },
+        "bow": {
+          "owned": false,
+          "tier": 0,
+          "durability": 0,
+          "maxDurability": 0,
+          "damage": 0
+        },
+        "armor": {
+          "helmet": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "chestplate": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "leggings": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          },
+          "boots": {
+            "owned": false,
+            "tier": 0,
+            "durability": 0,
+            "maxDurability": 0,
+            "defense": 0
+          }
+        }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 3,
+        "epic_crate": 1,
+        "legendary_crate": 0,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 0,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 1769514621058,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 1766968551797,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 0,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 45258,
+        "totalSpent": 0,
+        "totalDuels": 1,
+        "duelsWon": 1,
+        "duelsLost": 0,
+        "bossKills": 0,
+        "dungeonClears": 0
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "race": {
+        "id": "peasant",
+        "name": "Peasant",
+        "rarity": "basic",
+        "element": "earth",
+        "ability": "Pekerja Keras",
+        "bonus": {
+          "workMoneyMultiplier": 1.1
+        },
+        "bonusText": "+10% Work money"
+      }
+    }
+  },
+  "bea5d0c29868eafb19b677e4492": {
+    "username": "user_62895322847065@s.whatsapp.net",
+    "aliases": [
+      "62895322847065@s.whatsapp.net",
+      "158845758394492@lid"
+    ],
+    "money": 0,
+    "limit": 0,
+    "level_cache": 0,
+    "level": 1,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-29T00:24:46.994Z",
+    "updatedAt": "2025-12-29T00:39:42.602Z"
+  },
+  "c534399a878c9a1719b678b0885": {
+    "username": "user_6738323247@s.whatsapp.net",
+    "aliases": [
+      "6738323247@s.whatsapp.net"
+    ],
+    "money": 100,
+    "limit": 0,
+    "level_cache": 4,
+    "level": 7,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-29T00:38:43.589Z",
+    "updatedAt": "2025-12-29T00:40:17.639Z",
+    "rpg": {
+      "registered": true,
+      "name": "hana",
+      "registeredAt": "2025-12-29T00:38:43.590Z",
+      "exp": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "strength": 10,
+      "defense": 5,
+      "speed": 10,
+      "luck": 0,
+      "bank": 0,
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "helmet": null,
+        "boots": null
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "helmets": [],
+        "boots": []
+      },
+      "skills": {
+        "active": [],
+        "learned": [],
+        "passives": []
+      },
+      "materials": {
+        "stone": 0,
+        "coal": 0,
+        "iron": 0,
+        "copper": 0,
+        "gold": 0,
+        "silver": 0,
+        "diamond": 0,
+        "emerald": 0,
+        "mythril": 0,
+        "adamantine": 0,
+        "wood": 0,
+        "cloth": 0,
+        "leather": 0,
+        "string": 0,
+        "magic_essence": 0,
+        "void_essence": 0,
+        "nature_essence": 0,
+        "dragon_scale": 0,
+        "harpy_feather": 0,
+        "legendary_core": 0
+      },
+      "fish": {
+        "sardine": 0,
+        "anchovy": 0,
+        "carp": 0,
+        "salmon": 0,
+        "trout": 0,
+        "bass": 0,
+        "tuna": 0,
+        "swordfish": 0,
+        "lobster": 0,
+        "shark": 0,
+        "giant_squid": 0,
+        "manta_ray": 0,
+        "golden_koi": 0,
+        "leviathan": 0,
+        "sea_dragon": 0,
+        "poseidons_catch": 0,
+        "abyss_fish": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 5,
+        "apple": 3,
+        "golden_apple": 0,
+        "potion_health": 0,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "axe": {
+          "owned": false,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 0,
+        "epic_crate": 0,
+        "legendary_crate": 0,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 0,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 0,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 0,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 0,
+        "totalSpent": 0,
+        "totalDuels": 0,
+        "duelsWon": 0,
+        "duelsLost": 0,
+        "bossKills": 0,
+        "dungeonClears": 0,
+        "monstersKilled": 0,
+        "bossesKilled": 0
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "dailySkillUse": {},
+      "race": {
+        "id": "human",
+        "name": "Human",
+        "rarity": "basic",
+        "element": "neutral",
+        "ability": "Adaptasi",
+        "bonus": {
+          "expMultiplier": 1.05
+        },
+        "bonusText": "+5% EXP"
+      }
+    }
+  },
+  "13c41f81b5f2591819b679da61d": {
+    "username": "user_628990960662@s.whatsapp.net",
+    "aliases": [
+      "628990960662@s.whatsapp.net",
+      "280633750331581@lid"
+    ],
+    "money": 100,
+    "limit": 0,
+    "level_cache": 67,
+    "level": 107,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-29T00:59:03.581Z",
+    "updatedAt": "2025-12-29T01:41:06.998Z",
+    "rpg": {
+      "registered": true,
+      "name": "cipa",
+      "registeredAt": "2025-12-29T00:59:32.405Z",
+      "exp": 1165,
+      "health": 100,
+      "maxHealth": 1160,
+      "energy": 100,
+      "maxEnergy": 630,
+      "mana": 50,
+      "maxMana": 50,
+      "strength": 10,
+      "defense": 5,
+      "speed": 10,
+      "luck": 0,
+      "bank": 0,
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "helmet": null,
+        "boots": null
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "helmets": [],
+        "boots": []
+      },
+      "skills": {
+        "active": [
+          "tsunami"
+        ],
+        "learned": [],
+        "passives": []
+      },
+      "materials": {
+        "stone": 0,
+        "coal": 0,
+        "iron": 0,
+        "copper": 0,
+        "gold": 0,
+        "silver": 0,
+        "diamond": 0,
+        "emerald": 0,
+        "mythril": 0,
+        "adamantine": 0,
+        "wood": 0,
+        "cloth": 0,
+        "leather": 0,
+        "string": 0,
+        "magic_essence": 0,
+        "void_essence": 0,
+        "nature_essence": 0,
+        "dragon_scale": 0,
+        "harpy_feather": 0,
+        "legendary_core": 0
+      },
+      "fish": {
+        "sardine": 0,
+        "anchovy": 0,
+        "carp": 0,
+        "salmon": 0,
+        "trout": 0,
+        "bass": 0,
+        "tuna": 0,
+        "swordfish": 0,
+        "lobster": 0,
+        "shark": 0,
+        "giant_squid": 0,
+        "manta_ray": 0,
+        "golden_koi": 0,
+        "leviathan": 0,
+        "sea_dragon": 0,
+        "poseidons_catch": 0,
+        "abyss_fish": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 4,
+        "apple": 2,
+        "golden_apple": 0,
+        "potion_health": 0,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "axe": {
+          "owned": false,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 0,
+        "epic_crate": 0,
+        "legendary_crate": 0,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 0,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 1766973048977,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 0,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 0,
+        "totalSpent": 0,
+        "totalDuels": 5,
+        "duelsWon": 5,
+        "duelsLost": 0,
+        "bossKills": 0,
+        "dungeonClears": 0,
+        "monstersKilled": 0,
+        "bossesKilled": 0
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "dailySkillUse": {},
+      "race": {
+        "id": "merfolk",
+        "name": "Merfolk",
+        "rarity": "common",
+        "element": "water",
+        "ability": "Perenang",
+        "bonus": {
+          "fishingDropMultiplier": 1.15
+        },
+        "bonusText": "+15% Fishing drop"
+      }
+    }
+  },
+  "1e6a8f84adf75bbc19b679df879": {
+    "username": "user_6281320606187@s.whatsapp.net",
+    "aliases": [
+      "6281320606187@s.whatsapp.net",
+      "157586846445811@lid"
+    ],
+    "money": 100,
+    "limit": 0,
+    "level_cache": 4,
+    "level": 7,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-29T00:59:24.665Z",
+    "updatedAt": "2025-12-29T01:05:24.627Z",
+    "rpg": {
+      "registered": true,
+      "name": "cacha",
+      "registeredAt": "2025-12-29T00:59:24.667Z",
+      "exp": 0,
+      "health": 1,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "strength": 10,
+      "defense": 5,
+      "speed": 10,
+      "luck": 0,
+      "bank": 0,
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "helmet": null,
+        "boots": null
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "helmets": [],
+        "boots": []
+      },
+      "skills": {
+        "active": [],
+        "learned": [],
+        "passives": []
+      },
+      "materials": {
+        "stone": 0,
+        "coal": 0,
+        "iron": 0,
+        "copper": 0,
+        "gold": 0,
+        "silver": 0,
+        "diamond": 0,
+        "emerald": 0,
+        "mythril": 0,
+        "adamantine": 0,
+        "wood": 0,
+        "cloth": 0,
+        "leather": 0,
+        "string": 0,
+        "magic_essence": 0,
+        "void_essence": 0,
+        "nature_essence": 0,
+        "dragon_scale": 0,
+        "harpy_feather": 0,
+        "legendary_core": 0
+      },
+      "fish": {
+        "sardine": 0,
+        "anchovy": 0,
+        "carp": 0,
+        "salmon": 0,
+        "trout": 0,
+        "bass": 0,
+        "tuna": 0,
+        "swordfish": 0,
+        "lobster": 0,
+        "shark": 0,
+        "giant_squid": 0,
+        "manta_ray": 0,
+        "golden_koi": 0,
+        "leviathan": 0,
+        "sea_dragon": 0,
+        "poseidons_catch": 0,
+        "abyss_fish": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 5,
+        "apple": 3,
+        "golden_apple": 0,
+        "potion_health": 0,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "axe": {
+          "owned": false,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 0,
+        "epic_crate": 0,
+        "legendary_crate": 0,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 0,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 0,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 0,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 0,
+        "totalSpent": 0,
+        "totalDuels": 1,
+        "duelsWon": 0,
+        "duelsLost": 1,
+        "bossKills": 0,
+        "dungeonClears": 0,
+        "monstersKilled": 0,
+        "bossesKilled": 0
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "dailySkillUse": {},
+      "race": {
+        "id": "orc",
+        "name": "Orc",
+        "rarity": "common",
+        "element": "fire",
+        "ability": "Kekuatan Brutal",
+        "bonus": {
+          "strengthBonus": 0.1
+        },
+        "bonusText": "+10% Strength"
+      }
+    }
+  },
+  "211076ac8d82186619b679f2080": {
+    "username": "user_6289519983665@s.whatsapp.net",
+    "aliases": [
+      "6289519983665@s.whatsapp.net",
+      "229716913070141@lid"
+    ],
+    "money": 100,
+    "limit": 0,
+    "level_cache": 71,
+    "level": 100,
+    "role": "user",
+    "achievement": "gamers",
+    "status": "active",
+    "afk": {
+      "lastchat": 0,
+      "alasan": null
+    },
+    "createdAt": "2025-12-29T01:00:40.448Z",
+    "updatedAt": "2025-12-29T01:41:14.283Z",
+    "rpg": {
+      "registered": true,
+      "name": "tama",
+      "registeredAt": "2025-12-29T01:00:40.450Z",
+      "exp": 0,
+      "health": 1,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "strength": 10,
+      "defense": 5,
+      "speed": 100,
+      "luck": 0,
+      "bank": 0,
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "helmet": null,
+        "boots": null
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "helmets": [],
+        "boots": []
+      },
+      "skills": {
+        "active": [
+          "meteor"
+        ],
+        "learned": [],
+        "passives": []
+      },
+      "materials": {
+        "stone": 0,
+        "coal": 0,
+        "iron": 0,
+        "copper": 0,
+        "gold": 0,
+        "silver": 0,
+        "diamond": 0,
+        "emerald": 0,
+        "mythril": 0,
+        "adamantine": 0,
+        "wood": 0,
+        "cloth": 0,
+        "leather": 0,
+        "string": 0,
+        "magic_essence": 0,
+        "void_essence": 0,
+        "nature_essence": 0,
+        "dragon_scale": 0,
+        "harpy_feather": 0,
+        "legendary_core": 0
+      },
+      "fish": {
+        "sardine": 0,
+        "anchovy": 0,
+        "carp": 0,
+        "salmon": 0,
+        "trout": 0,
+        "bass": 0,
+        "tuna": 0,
+        "swordfish": 0,
+        "lobster": 0,
+        "shark": 0,
+        "giant_squid": 0,
+        "manta_ray": 0,
+        "golden_koi": 0,
+        "leviathan": 0,
+        "sea_dragon": 0,
+        "poseidons_catch": 0,
+        "abyss_fish": 0
+      },
+      "animals": {
+        "rabbit": 0,
+        "chicken": 0,
+        "deer": 0,
+        "boar": 0,
+        "wolf": 0,
+        "bear": 0,
+        "tiger": 0,
+        "lion": 0,
+        "elephant": 0,
+        "dragon": 0
+      },
+      "food": {
+        "raw_meat": 0,
+        "raw_fish": 0,
+        "raw_chicken": 0,
+        "cooked_meat": 0,
+        "cooked_fish": 0,
+        "cooked_chicken": 0,
+        "bread": 5,
+        "apple": 3,
+        "golden_apple": 0,
+        "potion_health": 0,
+        "potion_energy": 0,
+        "potion_strength": 0
+      },
+      "tools": {
+        "pickaxe": {
+          "owned": true,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        },
+        "fishingrod": {
+          "owned": true,
+          "tier": 1,
+          "durability": 40,
+          "maxDurability": 40
+        },
+        "axe": {
+          "owned": false,
+          "tier": 1,
+          "durability": 50,
+          "maxDurability": 50
+        }
+      },
+      "pets": {
+        "active": null,
+        "owned": []
+      },
+      "crates": {
+        "common_crate": 0,
+        "rare_crate": 0,
+        "epic_crate": 0,
+        "legendary_crate": 0,
+        "mythic_crate": 0
+      },
+      "cooldowns": {
+        "mine": 0,
+        "chop": 0,
+        "fish": 0,
+        "hunt": 0,
+        "adventure": 0,
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0,
+        "work": 0,
+        "crime": 0,
+        "rob": 0,
+        "duel": 1766973048977,
+        "heal": 0,
+        "cook": 0,
+        "craft": 0,
+        "trade": 0,
+        "pet_feed": 0,
+        "pet_train": 0,
+        "dungeon": 0,
+        "boss": 0
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalChopped": 0,
+        "totalFished": 0,
+        "totalHunted": 0,
+        "totalKills": 0,
+        "totalDeaths": 0,
+        "totalEarned": 0,
+        "totalSpent": 0,
+        "totalDuels": 4,
+        "duelsWon": 0,
+        "duelsLost": 4,
+        "bossKills": 0,
+        "dungeonClears": 0,
+        "monstersKilled": 0,
+        "bossesKilled": 0
+      },
+      "achievements": [],
+      "quests": {
+        "active": [],
+        "completed": []
+      },
+      "guild": {
+        "id": null,
+        "role": null,
+        "joinedAt": null
+      },
+      "dailySkillUse": {},
+      "race": {
+        "id": "celestial",
+        "name": "Celestial",
+        "rarity": "ultra_rare",
+        "element": "cosmic",
+        "ability": "Blessing of Stars",
+        "bonus": {
+          "allStatsBonus": 0.3
+        },
+        "bonusText": "+30% All stats"
+      }
+    }
+  }
 }
